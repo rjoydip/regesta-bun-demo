@@ -1,0 +1,21 @@
+{
+  "name": "regesta-bun-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun src/main.ts",
+    "lint": "oxlint",
+    "format": "oxfmt --write src",
+    "format:check": "oxfmt --check src",
+    "typecheck": "tsc --noEmit",
+    "fallow": "fallow",
+    "ci": "bun run typecheck && bun run lint && bun run format:check && bun run fallow"
+  },
+  "devDependencies": {
+    "@sxzz.dev/hello-regesta": "^0.0.0",
+    "fallow": "^2.94.0",
+    "oxfmt": "^0.54.0",
+    "oxlint": "^1.69.0",
+    "typescript": "^6.0.3"
+  }
+}
